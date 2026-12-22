@@ -1,0 +1,4 @@
+.DS_Store
+*.parts/
+*.rebuild
+checkpoints/model.ckpt
